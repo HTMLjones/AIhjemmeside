@@ -1,0 +1,43 @@
+body {
+    background-color: #b3afaf;
+}
+h1 {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.strongTitle {
+    color: red;
+}
+
+#dropdown {
+    display: block;
+    margin: 0 auto;
+}
+
+#workoutResult {
+    width: 400px;
+    height: 400px;
+    background-color: lightblue;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+.ronnie {
+    display: block;
+    margin: 0 auto;
+}
+
+#apiKey {
+    display: block;
+    margin: 0 auto;
+}
+
+#button {
+    display: block;
+    margin: 0 auto;
+}
